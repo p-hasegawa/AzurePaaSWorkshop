@@ -1,0 +1,19 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "az": true,
+        "npm install": true,
+        "npm run dev": true,
+        "unzip": true,
+        "zipinfo": true,
+        "/^bash -n \\./scripts/deploy-backend\\.sh; if \\(\\$LASTEXITCODE -eq 0\\) \\{ 'OK' \\}$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "Add-Type": true,
+        "Start-Job": true,
+        "Receive-Job": true,
+        "Stop-Job": true,
+        "Remove-Job": true,
+        "docker buildx": true
+    }
+}
